@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(C:\\projects\\numismatics-marketplace/**)",
+      "Read(C:\\projects\\numismatics-marketplace\\server\\api\\products/**)",
+      "Read(C:\\projects\\numismatics-marketplace\\server/**)",
+      "Read(C:\\projects\\numismatics-marketplace\\server\\db/**)",
+      "Bash(node *)",
+      "Bash(timeout *)",
+      "Bash(curl *)",
+      "Bash(powershell *)",
+      "Bash(taskkill *)",
+      "Bash($env:port=3001)",
+      "Bash(get-content *)",
+      "Bash($env:node_env='production')",
+      "Bash(netstat *)",
+      "Bash(findstr *)",
+      "Bash(npm install *)",
+      "Bash(select-object *)",
+      "Bash(start-process *)",
+      "Bash(start-sleep *)",
+      "Bash(start-transcript *)",
+      "Bash(stop-transcript)",
+      "Bash(cmd *)",
+      "Bash(npm run *)"
+    ]
+  },
+  "$version": 3
+}

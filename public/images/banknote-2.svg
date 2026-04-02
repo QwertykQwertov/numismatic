@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <defs>
+    <linearGradient id="paper2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F4E8"/>
+      <stop offset="50%" style="stop-color:#D4E8D4"/>
+      <stop offset="100%" style="stop-color:#C0D8C0"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="390" height="190" rx="10" fill="url(#paper2)" stroke="#556B55" stroke-width="3"/>
+  <rect x="20" y="20" width="360" height="160" fill="none" stroke="#556B55" stroke-width="1"/>
+  <text x="200" y="80" text-anchor="middle" font-size="42" font-weight="bold" fill="#556B55">1000</text>
+  <text x="200" y="120" text-anchor="middle" font-size="18" fill="#556B55">РУБЛЕЙ</text>
+  <text x="200" y="160" text-anchor="middle" font-size="16" fill="#556B55">1995 год</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="copper3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B87333"/>
+      <stop offset="50%" style="stop-color:#CD7F32"/>
+      <stop offset="100%" style="stop-color:#8B4513"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="180" fill="url(#copper3)" stroke="#5C3317" stroke-width="8"/>
+  <circle cx="200" cy="200" r="160" fill="none" stroke="#5C3317" stroke-width="2"/>
+  <text x="200" y="180" text-anchor="middle" font-size="42" font-weight="bold" fill="#5C3317">2</text>
+  <text x="200" y="230" text-anchor="middle" font-size="20" fill="#5C3317">КОПЕЙКИ</text>
+  <text x="200" y="340" text-anchor="middle" font-size="20" fill="#5C3317">1930</text>
+</svg>

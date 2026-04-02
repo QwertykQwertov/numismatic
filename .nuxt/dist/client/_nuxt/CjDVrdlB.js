@@ -1,0 +1,1 @@
+import{J as n}from"./C4X_10iG.js";const o=n((t,i)=>{const a=localStorage.getItem("admin_token");if(!a&&t.path.startsWith("/admin")&&t.path!=="/admin/login")return"/admin/login";if(a&&t.path==="/admin/login")return"/admin/products"});export{o as default};

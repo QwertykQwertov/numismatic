@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="gold3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DAA520"/>
+      <stop offset="50%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="180" fill="url(#gold3)" stroke="#8B6914" stroke-width="8"/>
+  <circle cx="200" cy="200" r="160" fill="none" stroke="#8B6914" stroke-width="2"/>
+  <text x="200" y="150" text-anchor="middle" font-size="28" font-weight="bold" fill="#8B6914">ЧЕР</text>
+  <text x="200" y="190" text-anchor="middle" font-size="36" font-weight="bold" fill="#8B6914">ВОНЕЦ</text>
+  <text x="200" y="340" text-anchor="middle" font-size="20" fill="#8B6914">1923</text>
+</svg>
