@@ -13,6 +13,7 @@ import 'node:url';
 import 'better-sqlite3';
 import 'path';
 import 'fs';
+import 'url';
 
 const JWT_SECRET = process.env.JWT_SECRET || "numismatics-secret-key-change-in-production";
 const login_post = eventHandler(async (event) => {

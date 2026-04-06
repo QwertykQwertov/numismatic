@@ -12,6 +12,7 @@ import 'better-sqlite3';
 import 'bcryptjs';
 import 'path';
 import 'fs';
+import 'url';
 
 const offers_get = eventHandler(async (event) => {
   if (event.method !== "GET") {

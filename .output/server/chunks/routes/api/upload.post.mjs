@@ -12,6 +12,7 @@ import 'better-sqlite3';
 import 'bcryptjs';
 import 'path';
 import 'fs';
+import 'url';
 
 const upload_post = eventHandler(async (event) => {
   if (event.method !== "POST") {

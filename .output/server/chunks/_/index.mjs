@@ -1,10 +1,13 @@
-import Database from 'better-sqlite3';
+import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import Database from 'better-sqlite3';
 import bcrypt from 'bcryptjs';
-import { join } from 'path';
+import { join, dirname } from 'path';
 import { existsSync, mkdirSync } from 'fs';
+import { fileURLToPath } from 'url';
 
-const dbPath = join(process.cwd(), "data", "numismatics.db");
-const dataDir = join(process.cwd(), "data");
+const __filename$1 = fileURLToPath(globalThis._importMeta_.url);
+const __dirname$1 = dirname(__filename$1);
+const dbPath = join(__dirname$1, "..", "..", "data", "numismatics.db");
+const dataDir = dirname(dbPath);
 if (!existsSync(dataDir)) {
   mkdirSync(dataDir, { recursive: true });
 }
